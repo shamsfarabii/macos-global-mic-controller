@@ -1,0 +1,33 @@
+# Swift Package Manager
+.build/
+.swiftpm/xcode/xcuserdata/
+Packages/
+
+# Built app bundle (output of build.sh)
+MicMute.app/
+
+# Debug symbols
+*.dSYM/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xcscmblueprint
+
+# Editor / IDE
+.idea/
+*.swp
+*~

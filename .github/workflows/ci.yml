@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build release binary
+        run: swift build -c release --product MicMute
+
+      - name: Build app bundle
+        run: ./build.sh
+
+      - name: Run CLI test harness
+        run: ./test.sh
+
+      - name: Run XCTest suite
+        run: swift test
